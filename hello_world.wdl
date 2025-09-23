@@ -2,7 +2,7 @@ version 1.0
 
 workflow minimal_hello_world {
   input {
-    String image = "rockylinux:9"
+    String image = "rockylinux:10"
   }
 
   call hello_world {
