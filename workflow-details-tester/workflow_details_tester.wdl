@@ -1,7 +1,7 @@
 version 1.1
 
-import "tasks.wdl" as tasks
-import "outer_subworkflow.wdl" as outer
+import "https://raw.githubusercontent.com/aednichols/test-wdls/master/workflow-details-tester/tasks.wdl" as tasks
+import "https://raw.githubusercontent.com/aednichols/test-wdls/master/workflow-details-tester/outer_subworkflow.wdl" as outer
 
 # A test workflow for the Terra workflow details page (call table, scatters, subworkflows, attempts, call caching).
 # Every message is lorem ipsum so it's obviously a test; call names say what each one tests.
